@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hotel Booking</string>
+
+    <!-- Main Activity -->
+    <string name="search_hotels">Search hotels by name or location</string>
+    <string name="per_night">per night</string>
+    <string name="my_bookings">My Bookings</string>
+
+    <!-- Hotel Details -->
+    <string name="hotel_details">Hotel Details</string>
+    <string name="amenities">Amenities</string>
+    <string name="pricing">Pricing</string>
+    <string name="book_now">Book Now</string>
+
+    <!-- Booking Activity -->
+    <string name="booking">Booking</string>
+    <string name="guest_name">Guest Name</string>
+    <string name="guest_email">Email Address</string>
+    <string name="guest_phone">Phone Number</string>
+    <string name="check_in_date">Check-in Date</string>
+    <string name="check_out_date">Check-out Date</string>
+    <string name="number_of_guests">Number of Guests</string>
+    <string name="number_of_rooms">Number of Rooms</string>
+    <string name="total_price">Total Price</string>
+    <string name="confirm_booking">Confirm Booking</string>
+
+    <!-- My Bookings Activity -->
+    <string name="no_bookings">No bookings yet</string>
+    <string name="cancel">Cancel</string>
+</resources>
